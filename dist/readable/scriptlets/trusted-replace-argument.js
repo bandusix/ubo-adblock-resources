@@ -62,7 +62,7 @@ function trustedReplaceArgument(
         const argAfter = replacer(argBefore);
         if ( argAfter !== argBefore ) {
             setArg(context, argAfter);
-            safe.uboLog(logPrefix, `Replaced argument:\nBefore: ${JSON.stringify(argBefore)}\nAfter: ${argAfter}`);
+            safe.uboLog(logPrefix, 'Replaced argument:\nBefore:', argBefore, '\nAfter:', argAfter);
         }
         return context.reflect();
     });
