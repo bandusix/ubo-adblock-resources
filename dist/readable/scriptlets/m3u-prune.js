@@ -136,7 +136,7 @@ function m3uPrune(
             safe.uboLog(toLog.join('\n'));
         }
         return responseAfter;
-    })
+    });
     self.XMLHttpRequest.prototype.open = new Proxy(self.XMLHttpRequest.prototype.open, {
         apply: async (target, thisArg, args) => {
             if ( reUrl.test(urlFromArg(args[1])) === false ) {
